@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mixing &amp; Mastering Kursu</title>
+  <meta name="description" content="Mixing ve mastering kursu: sıfırdan profesyonel ses işlemeye uygulamalı eğitim.">
+  <meta name="theme-color" content="#07090f">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Ana sayfa">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span data-brand></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Ana menü">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#kurs">Kurs</a></li>
+          <li><a class="nav__link" href="#mufredat">Müfredat</a></li>
+          <li><a class="nav__link" href="#egitmen">Eğitmen</a></li>
+          <li><a class="nav__link" href="#sss">SSS</a></li>
+        </ul>
+        <a class="nav__login" href="#ogrenci-girisi" data-login>Öğrenci girişi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="section hero" id="kurs" aria-labelledby="kurs-baslik">
+      <div class="hero__bg" aria-hidden="true"><canvas class="hero__canvas"></canvas></div>
+      <div class="container hero__content">
+        <span class="eyebrow" style="--i:0">Mixing &amp; Mastering Kursu</span>
+        <h1 id="kurs-baslik" style="--i:1">Sesini <span class="text-gradient">ustalıkla</span> şekillendir.</h1>
+        <p class="hero__lead" style="--i:2">Mixing ve mastering'i uygulamalı projelerle, adım adım öğren. EQ'dan loudness'a kayıt sonrası tüm süreci kavra.</p>
+        <div class="hero__actions" style="--i:3">
+          <a class="btn btn--primary btn--lg" href="#ozellikler">Kursa göz at</a>
+          <a class="btn btn--ghost btn--lg" href="#ucretsiz-ders">Ücretsiz ders</a>
+        </div>
+        <!-- YER TUTUCU: gerçek rakamlar gelince XX değerlerini değiştir -->
+        <ul class="stats" style="--i:4" aria-label="Kurs rakamları (yer tutucu)">
+          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">ders</span></li>
+          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">saat içerik</span></li>
+          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">öğrenci</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="ozellikler" aria-labelledby="ozellikler-baslik">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Kapsam</span>
+          <h2 id="ozellikler-baslik">Kurs ne anlatıyor?</h2>
+          <p>Bir şarkıyı kayıttan yayına taşımak için gereken temel becerileri uygulamalı olarak öğrenirsin.</p>
+        </header>
+        <ul class="features">
+          <li data-reveal style="--i:0">
+            <article class="card feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 16c3 0 3-8 6-8s3 9 6 9 3-6 6-6"/></svg>
+              </div>
+              <h3>EQ ve Kompresyon</h3>
+              <p>Frekans dengesini kur, dinamikleri kontrol altına al. Ne zaman, neden ve ne kadar işlem yapacağını öğren.</p>
+            </article>
+          </li>
+          <li data-reveal style="--i:1">
+            <article class="card feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 4v16M12 4v16M18 4v16"/><circle class="knob knob--down" cx="6" cy="14" r="2"/><circle class="knob knob--up" cx="12" cy="8" r="2"/><circle class="knob knob--down" cx="18" cy="15" r="2"/></svg>
+              </div>
+              <h3>Mix Dengesi</h3>
+              <p>Seviye, panorama ve derinlikle her enstrümana yerini ver; miksi net ve tutarlı hale getir.</p>
+            </article>
+          </li>
+          <li data-reveal style="--i:2">
+            <article class="card feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
+              </div>
+              <h3>Mastering</h3>
+              <p>Miksi yayına hazırlayan son adımlar: tonal denge, dinamik kontrolü ve nihai çıktı.</p>
+            </article>
+          </li>
+          <li data-reveal style="--i:3">
+            <article class="card feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 17a8 8 0 0 1 16 0"/><path class="needle" d="M12 17l-4-5"/><circle cx="12" cy="17" r="1"/></svg>
+              </div>
+              <h3>Referans ve Loudness</h3>
+              <p>Referans parçalarla kıyasla, loudness'ı doğru ölç; farklı ortamlarda tutarlı duyulan bir sonuç elde et.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="mufredat" aria-labelledby="mufredat-baslik">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Müfredat</span>
+          <h2 id="mufredat-baslik">Modül modül ilerle</h2>
+          <p>Her modülün içeriğine göz atmak için modül başlığına tıkla.</p>
+        </header>
+        <div class="acc" data-acc data-reveal>
+          <div class="acc__item is-open">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-1-btn" aria-expanded="true" aria-controls="mod-1"><span class="acc__num">01</span><span class="acc__title">Giriş ve dinleme ortamı</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-1" role="region" aria-labelledby="mod-1-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Monitör ve kulaklık seçimi, yerleşim</li>
+              <li>Odayı tanımak: akustik sorunların temeli</li>
+              <li>Referans dinleme alışkanlıkları</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-2-btn" aria-expanded="false" aria-controls="mod-2"><span class="acc__num">02</span><span class="acc__title">Gain staging</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-2" role="region" aria-labelledby="mod-2-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Seviye yönetimi ve headroom mantığı</li>
+              <li>Kanal, bus ve master seviyelerini dengelemek</li>
+              <li>Temiz bir başlangıç için kayıt seviyeleri</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-3-btn" aria-expanded="false" aria-controls="mod-3"><span class="acc__num">03</span><span class="acc__title">EQ</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-3" role="region" aria-labelledby="mod-3-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Filtreler, bantlar ve eğri tipleri</li>
+              <li>Çıkarmalı ve eklemeli EQ yaklaşımları</li>
+              <li>Maskelemeyi çözmek, netlik kazanmak</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-4-btn" aria-expanded="false" aria-controls="mod-4"><span class="acc__num">04</span><span class="acc__title">Kompresyon</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-4" role="region" aria-labelledby="mod-4-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Threshold, ratio, attack ve release</li>
+              <li>Paralel ve bus kompresyonu</li>
+              <li>Ne zaman sıkıştırmamalı: dinamikleri korumak</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-5-btn" aria-expanded="false" aria-controls="mod-5"><span class="acc__num">05</span><span class="acc__title">Efektler ve alan</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-5" role="region" aria-labelledby="mod-5-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Reverb ve delay: send/return kullanımı</li>
+              <li>Derinlik ve panorama ile alan yaratmak</li>
+              <li>Efektleri miksi bulanıklaştırmadan kullanmak</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-6-btn" aria-expanded="false" aria-controls="mod-6"><span class="acc__num">06</span><span class="acc__title">Mix otomasyonu</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-6" role="region" aria-labelledby="mod-6-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Seviye otomasyonuyla vurgu ve denge</li>
+              <li>Bölümler arası geçişleri canlandırmak</li>
+              <li>Otomasyonu düzenli ve geri alınabilir tutmak</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-7-btn" aria-expanded="false" aria-controls="mod-7"><span class="acc__num">07</span><span class="acc__title">Mastering zinciri</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-7" role="region" aria-labelledby="mod-7-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Tonal denge ve stereo genişlik</li>
+              <li>Dinamik kontrolü ve limiter kullanımı</li>
+              <li>Zincirdeki sıranın etkisi</li>
+            </ul></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-8-btn" aria-expanded="false" aria-controls="mod-8"><span class="acc__num">08</span><span class="acc__title">Teslim ve loudness</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="mod-8" role="region" aria-labelledby="mod-8-btn"><div class="acc__inner"><ul class="acc__list">
+              <li>Loudness ölçümü ve hedefleri</li>
+              <li>Platformlara göre dosya formatı ve teslim</li>
+              <li>Son kontrol ve referansla karşılaştırma</li>
+            </ul></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="egitmen" aria-labelledby="egitmen-baslik">
+      <div class="container">
+        <div class="instructor">
+          <div class="instructor__photo" data-reveal>
+            <div class="instructor__ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+              <span>Fotoğraf yeri</span>
+            </div>
+            <img src="assets/egitmen.jpg" alt="Eğitmen portresi" width="640" height="800" loading="lazy" onerror="this.remove()">
+          </div>
+          <div data-reveal style="--i:1">
+            <span class="eyebrow">Eğitmen</span>
+            <h2 id="egitmen-baslik">Kursu kim anlatıyor?</h2>
+            <h3 class="instructor__name"><span class="ph">Eğitmen Adı</span></h3>
+            <p class="instructor__role">Mixing &amp; Mastering Eğitmeni</p>
+            <p class="ph-block">[Biyografi yer tutucu: eğitmenin deneyimi, çalıştığı türler ve eğitim yaklaşımı buraya gelecek.]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kayit" aria-labelledby="kayit-baslik">
+      <div class="container">
+        <div class="card enroll" data-reveal>
+          <span class="eyebrow">Kayıt</span>
+          <h2 id="kayit-baslik">Kursa katıl</h2>
+          <!-- YER TUTUCU: gerçek fiyat ve ayrıntılar gelince XX değerlerini değiştir -->
+          <p class="price"><span class="price__value is-placeholder">XX</span><span class="price__note">Fiyat bilgisi eklenecek</span></p>
+          <dl class="enroll__list">
+            <div><dt>Ders sayısı</dt><dd><span class="ph">XX</span></dd></div>
+            <div><dt>Toplam süre</dt><dd><span class="ph">XX saat</span></dd></div>
+            <div><dt>Erişim süresi</dt><dd><span class="ph">XX</span></dd></div>
+          </dl>
+          <a class="btn btn--primary btn--lg btn--block" href="#">Kayıt ol</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="sss" aria-labelledby="sss-baslik">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">SSS</span>
+          <h2 id="sss-baslik">Sıkça Sorulan Sorular</h2>
+        </header>
+        <div class="acc" data-acc data-reveal>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-1-btn" aria-expanded="false" aria-controls="sss-1"><span class="acc__title">Mixing ile mastering arasındaki fark nedir?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="sss-1" role="region" aria-labelledby="sss-1-btn"><div class="acc__inner"><p>Mixing, kaydedilen parçaların seviye, ton, panorama ve efektlerle tek bir dengeli karışıma dönüştürülmesidir. Mastering ise biten miksin yayın öncesi son tonal ve dinamik cilasıdır.</p></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-2-btn" aria-expanded="false" aria-controls="sss-2"><span class="acc__title">Kursa başlamak için önceden müzik prodüksiyon bilgisi gerekli mi?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="sss-2" role="region" aria-labelledby="sss-2-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-3-btn" aria-expanded="false" aria-controls="sss-3"><span class="acc__title">Hangi program (DAW) üzerinden anlatılıyor?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="sss-3" role="region" aria-labelledby="sss-3-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-4-btn" aria-expanded="false" aria-controls="sss-4"><span class="acc__title">Dersler nasıl işleniyor, ne kadar süre erişebilirim?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="sss-4" role="region" aria-labelledby="sss-4-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+          </div>
+          <div class="acc__item">
+            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-5-btn" aria-expanded="false" aria-controls="sss-5"><span class="acc__title">Ücretsiz ders var mı, nasıl ulaşabilirim?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+            <div class="acc__panel" id="sss-5" role="region" aria-labelledby="sss-5-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Başa dön"><span class="brand__mark" aria-hidden="true"></span><span data-brand></span></a>
+        <p class="footer__about">Mixing ve mastering eğitimi.</p>
+      </div>
+      <!-- YER TUTUCU: gerçek sosyal medya bağlantılarını ekle -->
+      <nav aria-label="Sosyal medya">
+        <ul class="social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span data-year></span> <span data-brand></span>. Tüm hakları saklıdır.</p>
+      <a class="footer__login" href="#ogrenci-girisi" data-login>Öğrenci girişi</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="ogrenci-girisi" aria-labelledby="login-baslik">
+    <div class="modal__inner">
+      <div class="modal__head">
+        <h2 id="login-baslik">Öğrenci girişi</h2>
+        <button class="modal__close" type="button" data-close aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <form class="login" id="login-form" autocomplete="off" novalidate>
+        <label class="login__label" for="login-pass">Parola</label>
+        <input class="login__input" id="login-pass" name="parola" type="password" autocomplete="off" spellcheck="false" autofocus aria-describedby="login-msg">
+        <p class="login__msg" id="login-msg" role="alert"></p>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Giriş</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>
