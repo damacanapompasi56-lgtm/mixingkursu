@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mixing &amp; Mastering Kursu</title>
-  <meta name="description" content="Mixing ve mastering kursu: sıfırdan profesyonel ses işlemeye uygulamalı eğitim.">
-  <meta name="theme-color" content="#07090f">
+  <meta name="description" content="Mixing ve mastering kursu. EQ'dan kompresyona, limiter'dan LUFS ölçümüne sekiz modül. Kurs ücreti 150 TL.">
+  <meta name="theme-color" content="#efe9dd">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo+Narrow:wght@500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js")</script>
   <script src="js/main.js" defer></script>
@@ -30,8 +33,9 @@
       <nav class="nav" id="site-nav" aria-label="Ana menü">
         <ul class="nav__list">
           <li><a class="nav__link" href="#kurs">Kurs</a></li>
+          <li><a class="nav__link" href="#lufs">LUFS</a></li>
           <li><a class="nav__link" href="#mufredat">Müfredat</a></li>
-          <li><a class="nav__link" href="#egitmen">Eğitmen</a></li>
+          <li><a class="nav__link" href="#egitmenler">Eğitmenler</a></li>
           <li><a class="nav__link" href="#sss">SSS</a></li>
         </ul>
         <a class="nav__login" href="#ogrenci-girisi" data-login>Öğrenci girişi</a>
@@ -40,213 +44,265 @@
   </header>
 
   <main id="icerik" tabindex="-1">
-    <section class="section hero" id="kurs" aria-labelledby="kurs-baslik">
-      <div class="hero__bg" aria-hidden="true"><canvas class="hero__canvas"></canvas></div>
-      <div class="container hero__content">
-        <span class="eyebrow" style="--i:0">Mixing &amp; Mastering Kursu</span>
-        <h1 id="kurs-baslik" style="--i:1">Sesini <span class="text-gradient">ustalıkla</span> şekillendir.</h1>
-        <p class="hero__lead" style="--i:2">Mixing ve mastering'i uygulamalı projelerle, adım adım öğren. EQ'dan loudness'a kayıt sonrası tüm süreci kavra.</p>
-        <div class="hero__actions" style="--i:3">
-          <a class="btn btn--primary btn--lg" href="#ozellikler">Kursa göz at</a>
-          <a class="btn btn--ghost btn--lg" href="#ucretsiz-ders">Ücretsiz ders</a>
-        </div>
-        <!-- YER TUTUCU: gerçek rakamlar gelince XX değerlerini değiştir -->
-        <ul class="stats" style="--i:4" aria-label="Kurs rakamları (yer tutucu)">
-          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">ders</span></li>
-          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">saat içerik</span></li>
-          <li><span class="stat__value is-placeholder">XX</span><span class="stat__label">öğrenci</span></li>
-        </ul>
-      </div>
-    </section>
 
-    <section class="section section--alt" id="ozellikler" aria-labelledby="ozellikler-baslik">
+    <section class="hero" id="kurs" aria-labelledby="kurs-baslik">
       <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="eyebrow">Kapsam</span>
-          <h2 id="ozellikler-baslik">Kurs ne anlatıyor?</h2>
-          <p>Bir şarkıyı kayıttan yayına taşımak için gereken temel becerileri uygulamalı olarak öğrenirsin.</p>
-        </header>
-        <ul class="features">
-          <li data-reveal style="--i:0">
-            <article class="card feature">
-              <div class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 16c3 0 3-8 6-8s3 9 6 9 3-6 6-6"/></svg>
-              </div>
-              <h3>EQ ve Kompresyon</h3>
-              <p>Frekans dengesini kur, dinamikleri kontrol altına al. Ne zaman, neden ve ne kadar işlem yapacağını öğren.</p>
-            </article>
-          </li>
-          <li data-reveal style="--i:1">
-            <article class="card feature">
-              <div class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M6 4v16M12 4v16M18 4v16"/><circle class="knob knob--down" cx="6" cy="14" r="2"/><circle class="knob knob--up" cx="12" cy="8" r="2"/><circle class="knob knob--down" cx="18" cy="15" r="2"/></svg>
-              </div>
-              <h3>Mix Dengesi</h3>
-              <p>Seviye, panorama ve derinlikle her enstrümana yerini ver; miksi net ve tutarlı hale getir.</p>
-            </article>
-          </li>
-          <li data-reveal style="--i:2">
-            <article class="card feature">
-              <div class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
-              </div>
-              <h3>Mastering</h3>
-              <p>Miksi yayına hazırlayan son adımlar: tonal denge, dinamik kontrolü ve nihai çıktı.</p>
-            </article>
-          </li>
-          <li data-reveal style="--i:3">
-            <article class="card feature">
-              <div class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 17a8 8 0 0 1 16 0"/><path class="needle" d="M12 17l-4-5"/><circle cx="12" cy="17" r="1"/></svg>
-              </div>
-              <h3>Referans ve Loudness</h3>
-              <p>Referans parçalarla kıyasla, loudness'ı doğru ölç; farklı ortamlarda tutarlı duyulan bir sonuç elde et.</p>
-            </article>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="mufredat" aria-labelledby="mufredat-baslik">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="eyebrow">Müfredat</span>
-          <h2 id="mufredat-baslik">Modül modül ilerle</h2>
-          <p>Her modülün içeriğine göz atmak için modül başlığına tıkla.</p>
-        </header>
-        <div class="acc" data-acc data-reveal>
-          <div class="acc__item is-open">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-1-btn" aria-expanded="true" aria-controls="mod-1"><span class="acc__num">01</span><span class="acc__title">Giriş ve dinleme ortamı</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-1" role="region" aria-labelledby="mod-1-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Monitör ve kulaklık seçimi, yerleşim</li>
-              <li>Odayı tanımak: akustik sorunların temeli</li>
-              <li>Referans dinleme alışkanlıkları</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-2-btn" aria-expanded="false" aria-controls="mod-2"><span class="acc__num">02</span><span class="acc__title">Gain staging</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-2" role="region" aria-labelledby="mod-2-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Seviye yönetimi ve headroom mantığı</li>
-              <li>Kanal, bus ve master seviyelerini dengelemek</li>
-              <li>Temiz bir başlangıç için kayıt seviyeleri</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-3-btn" aria-expanded="false" aria-controls="mod-3"><span class="acc__num">03</span><span class="acc__title">EQ</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-3" role="region" aria-labelledby="mod-3-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Filtreler, bantlar ve eğri tipleri</li>
-              <li>Çıkarmalı ve eklemeli EQ yaklaşımları</li>
-              <li>Maskelemeyi çözmek, netlik kazanmak</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-4-btn" aria-expanded="false" aria-controls="mod-4"><span class="acc__num">04</span><span class="acc__title">Kompresyon</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-4" role="region" aria-labelledby="mod-4-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Threshold, ratio, attack ve release</li>
-              <li>Paralel ve bus kompresyonu</li>
-              <li>Ne zaman sıkıştırmamalı: dinamikleri korumak</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-5-btn" aria-expanded="false" aria-controls="mod-5"><span class="acc__num">05</span><span class="acc__title">Efektler ve alan</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-5" role="region" aria-labelledby="mod-5-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Reverb ve delay: send/return kullanımı</li>
-              <li>Derinlik ve panorama ile alan yaratmak</li>
-              <li>Efektleri miksi bulanıklaştırmadan kullanmak</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-6-btn" aria-expanded="false" aria-controls="mod-6"><span class="acc__num">06</span><span class="acc__title">Mix otomasyonu</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-6" role="region" aria-labelledby="mod-6-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Seviye otomasyonuyla vurgu ve denge</li>
-              <li>Bölümler arası geçişleri canlandırmak</li>
-              <li>Otomasyonu düzenli ve geri alınabilir tutmak</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-7-btn" aria-expanded="false" aria-controls="mod-7"><span class="acc__num">07</span><span class="acc__title">Mastering zinciri</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-7" role="region" aria-labelledby="mod-7-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Tonal denge ve stereo genişlik</li>
-              <li>Dinamik kontrolü ve limiter kullanımı</li>
-              <li>Zincirdeki sıranın etkisi</li>
-            </ul></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-8-btn" aria-expanded="false" aria-controls="mod-8"><span class="acc__num">08</span><span class="acc__title">Teslim ve loudness</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="mod-8" role="region" aria-labelledby="mod-8-btn"><div class="acc__inner"><ul class="acc__list">
-              <li>Loudness ölçümü ve hedefleri</li>
-              <li>Platformlara göre dosya formatı ve teslim</li>
-              <li>Son kontrol ve referansla karşılaştırma</li>
-            </ul></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="egitmen" aria-labelledby="egitmen-baslik">
-      <div class="container">
-        <div class="instructor">
-          <div class="instructor__photo" data-reveal>
-            <div class="instructor__ph" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
-              <span>Fotoğraf yeri</span>
+        <div class="hero__grid">
+          <div>
+            <p class="label">Mixing &amp; mastering kursu</p>
+            <h1 id="kurs-baslik">Sesini platform kısmadan önce sen ayarla.</h1>
+            <p class="lead">Mixing'den mastering'e, EQ'dan LUFS ölçümüne: sekiz modülde parçanı dinlenir hale getiriyoruz. Bol dinleme, az efsane.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="#kayit">Kayıt ol — 150 TL</a>
+              <a class="btn btn--lg" href="#mufredat">Müfredata bak</a>
             </div>
-            <img src="assets/egitmen.jpg" alt="Eğitmen portresi" width="640" height="800" loading="lazy" onerror="this.remove()">
           </div>
-          <div data-reveal style="--i:1">
-            <span class="eyebrow">Eğitmen</span>
-            <h2 id="egitmen-baslik">Kursu kim anlatıyor?</h2>
-            <h3 class="instructor__name"><span class="ph">Eğitmen Adı</span></h3>
-            <p class="instructor__role">Mixing &amp; Mastering Eğitmeni</p>
-            <p class="ph-block">[Biyografi yer tutucu: eğitmenin deneyimi, çalıştığı türler ve eğitim yaklaşımı buraya gelecek.]</p>
-          </div>
+
+          <figure class="meter" data-meter role="img" aria-label="Demo LUFS göstergesi. Hedef çizgisi eksi 14 LUFS.">
+            <div class="meter__head"><span>Loudness · LUFS</span><span class="meter__live">Demo</span></div>
+            <div class="meter__grid" aria-hidden="true">
+              <span></span>
+              <div class="meter__scale meter__scale--top"><span style="left:65%">Hedef −14</span></div>
+              <span></span>
+
+              <span class="meter__lbl">M</span>
+              <div class="meter__bar" data-bar="m"></div>
+              <span class="meter__val" data-val="m">−14,0</span>
+
+              <span class="meter__lbl">S</span>
+              <div class="meter__bar" data-bar="s"></div>
+              <span class="meter__val" data-val="s">−14,0</span>
+
+              <span class="meter__lbl">I</span>
+              <div class="meter__bar" data-bar="i"></div>
+              <span class="meter__val" data-val="i">−14,0</span>
+
+              <span></span>
+              <div class="meter__scale meter__scale--bottom"><span style="left:0">−40</span><span style="left:25%">−30</span><span style="left:50%">−20</span><span style="left:75%">−10</span><span style="left:100%">0</span></div>
+              <span></span>
+            </div>
+            <p class="meter__legend" aria-hidden="true">M momentary · S short-term · I integrated</p>
+            <figcaption class="meter__note">Demo gösterge. Hedef çizgisi gerçek.</figcaption>
+          </figure>
         </div>
+
+        <ul class="facts">
+          <li><span class="facts__n">8</span><span class="facts__t">modül</span></li>
+          <li><span class="facts__n">150 TL</span><span class="facts__t">kurs ücreti</span></li>
+          <li><span class="facts__n">−14 LUFS</span><span class="facts__t">streaming hedefi</span></li>
+        </ul>
+      </div>
+
+      <div class="band" aria-hidden="true">
+        <ul class="container band__list">
+          <li>EQ</li><li>Kompresyon</li><li>Mix dengesi</li><li>Mastering</li><li>LUFS ölçümü</li><li>True peak</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" id="kayit" aria-labelledby="kayit-baslik">
-      <div class="container">
-        <div class="card enroll" data-reveal>
-          <span class="eyebrow">Kayıt</span>
-          <h2 id="kayit-baslik">Kursa katıl</h2>
-          <!-- YER TUTUCU: gerçek fiyat ve ayrıntılar gelince XX değerlerini değiştir -->
-          <p class="price"><span class="price__value is-placeholder">XX</span><span class="price__note">Fiyat bilgisi eklenecek</span></p>
-          <dl class="enroll__list">
-            <div><dt>Ders sayısı</dt><dd><span class="ph">XX</span></dd></div>
-            <div><dt>Toplam süre</dt><dd><span class="ph">XX saat</span></dd></div>
-            <div><dt>Erişim süresi</dt><dd><span class="ph">XX</span></dd></div>
+    <section class="sec" id="lufs" aria-labelledby="lufs-baslik">
+      <div class="container sec__grid">
+        <div class="sec__num" aria-hidden="true">01</div>
+        <div class="sec__body">
+          <h2 id="lufs-baslik">LUFS nedir?</h2>
+          <div class="cols">
+            <div data-reveal>
+              <p class="lead">dB'nin kulağa göre ayarlanmış hali.</p>
+              <p>Tepe seviyesi aynı olan iki parçadan biri neden daha yüksek geliyor? Çünkü kulak tek bir tepeyi değil, ortalamayı dinler. LUFS o ortalamayı, kulağın hassasiyetine göre ağırlıklandırarak ölçer.</p>
+              <p>Streaming platformları da parçaları bu sayıya bakarak ayarlar. Sesin kısılıp kısılmayacağına LUFS karar verir; ego değil.</p>
+            </div>
+            <dl class="spec" data-reveal style="--i:1">
+              <div class="spec__row"><dt>Momentary</dt><dd>400 milisaniyelik pencere.<small>Hızlı ve zıplak. Vuruşları gösterir.</small></dd></div>
+              <div class="spec__row"><dt>Short-term</dt><dd>Son 3 saniye.<small>Nakarat mı fazla yüksek, geçiş mi sert? Buraya bakılır.</small></dd></div>
+              <div class="spec__row"><dt>Integrated</dt><dd>Parçanın tamamı, tek sayı.<small>Platform hedefleri bu değer üzerinden konuşulur.</small></dd></div>
+              <div class="spec__row"><dt>True peak</dt><dd>dBTP cinsinden gerçek tepe.<small>Örnekler arasında saklanan tepeleri de yakalar. Taşma olmasın diye tavan genelde −1 dBTP civarı bırakılır.</small></dd></div>
+            </dl>
+          </div>
+
+          <h3 class="sub">Hedefler</h3>
+          <div class="ruler" role="img" aria-label="LUFS cetveli: eksi 16 sakin, eksi 14 streaming, eksi 9 kulüp" data-reveal>
+            <div class="ruler__line"></div>
+            <div class="ruler__mark" style="--p:28.57%"><b>−16</b><i>sakin</i></div>
+            <div class="ruler__mark ruler__mark--up" style="--p:42.86%"><b>−14</b><i>streaming</i></div>
+            <div class="ruler__mark" style="--p:78.57%"><b>−9</b><i>kulüp</i></div>
+          </div>
+          <dl class="spec targets" data-reveal>
+            <div class="spec__row"><dt>−14<span>LUFS</span></dt><dd>Streaming hedefi.<small>Birçok platform parçayı yaklaşık bu seviyeye normalize eder; daha yüksek geleni kısar.</small></dd></div>
+            <div class="spec__row"><dt>−16<span>LUFS</span></dt><dd>Daha sakin hedef.<small>Bazı platformlar ve podcast'ler bu civarı tercih eder.</small></dd></div>
+            <div class="spec__row"><dt>−9<span>LUFS</span></dt><dd>Kulüp ve DJ seti.<small>Yüksek ve sıkı. Streaming'e aynen yüklersen kısılır.</small></dd></div>
           </dl>
-          <a class="btn btn--primary btn--lg btn--block" href="#">Kayıt ol</a>
+          <p class="note">Daha yüksek, daha iyi demek değil. Daha yüksek, daha çok kısılmak demek. Değerler yaklaşıktır; platformlar kurallarını zaman zaman değiştirir, teslimden önce kontrol edilir.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section--alt" id="sss" aria-labelledby="sss-baslik">
-      <div class="container">
-        <header class="section-head" data-reveal>
-          <span class="eyebrow">SSS</span>
-          <h2 id="sss-baslik">Sıkça Sorulan Sorular</h2>
-        </header>
-        <div class="acc" data-acc data-reveal>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-1-btn" aria-expanded="false" aria-controls="sss-1"><span class="acc__title">Mixing ile mastering arasındaki fark nedir?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="sss-1" role="region" aria-labelledby="sss-1-btn"><div class="acc__inner"><p>Mixing, kaydedilen parçaların seviye, ton, panorama ve efektlerle tek bir dengeli karışıma dönüştürülmesidir. Mastering ise biten miksin yayın öncesi son tonal ve dinamik cilasıdır.</p></div></div>
+    <section class="sec" id="mufredat" aria-labelledby="mufredat-baslik">
+      <div class="container sec__grid">
+        <div class="sec__num" aria-hidden="true">02</div>
+        <div class="sec__body">
+          <h2 id="mufredat-baslik">Müfredat</h2>
+          <p class="lead">Sekiz modül, sırayla. Her birinde bir şey yapıyoruz, bir şey ölçüyoruz.</p>
+          <div class="acc" data-acc data-reveal>
+
+            <div class="acc__item is-open">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-1-btn" aria-expanded="true" aria-controls="mod-1"><span class="acc__num">01</span><span class="acc__title">Giriş ve dinleme ortamı</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-1" role="region" aria-labelledby="mod-1-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Monitör ve kulaklık seçimi, yerleşim, odayı tanımak</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Kulak yorulur, metre yorulmaz: dinleme seviyesini sabitlemek</li>
+                <li>Referans dinleme alışkanlıkları</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-2-btn" aria-expanded="false" aria-controls="mod-2"><span class="acc__num">02</span><span class="acc__title">Gain staging</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-2" role="region" aria-labelledby="mod-2-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Headroom; kanal, bus ve master seviyeleri</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Mix aşamasında LUFS kovalamak neden gereksiz</li>
+                <li>Temiz kayıt seviyesi</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-3-btn" aria-expanded="false" aria-controls="mod-3"><span class="acc__num">03</span><span class="acc__title">EQ</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-3" role="region" aria-labelledby="mod-3-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Filtreler, bantlar; çıkarmalı ve eklemeli EQ</li>
+                <li>Maskeleme ve netlik</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Tizi açınca ölçüm de oynar: EQ'nun LUFS'a etkisi</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-4-btn" aria-expanded="false" aria-controls="mod-4"><span class="acc__num">04</span><span class="acc__title">Kompresyon</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-4" role="region" aria-labelledby="mod-4-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Threshold, ratio, attack, release; paralel ve bus kompresyonu</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Kompresyon short-term LUFS'u ve dinamik aralığı nasıl değiştirir</li>
+                <li>Ne zaman sıkıştırmamalı</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-5-btn" aria-expanded="false" aria-controls="mod-5"><span class="acc__num">05</span><span class="acc__title">Efektler ve alan</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-5" role="region" aria-labelledby="mod-5-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Reverb, delay, send/return; derinlik ve panorama</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Efekt açık/kapalı kıyasını LUFS'u eşitleyerek yapmak: yüksek olan hep iyi gelir</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-6-btn" aria-expanded="false" aria-controls="mod-6"><span class="acc__num">06</span><span class="acc__title">Mix otomasyonu</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-6" role="region" aria-labelledby="mod-6-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Seviye otomasyonuyla vurgu ve denge</li>
+                <li>Bölüm geçişlerini canlandırmak</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Short-term grafiğinden bölümler arası seviye farkını yakalamak</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-7-btn" aria-expanded="false" aria-controls="mod-7"><span class="acc__num">07</span><span class="acc__title">Mastering zinciri</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-7" role="region" aria-labelledby="mod-7-btn"><div class="acc__inner"><ul class="acc__list">
+                <li>Tonal denge ve stereo genişlik</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Limiter'ı hedef LUFS'a göre ayarlamak, true peak tavanı</li>
+                <li>Zincirdeki sıranın etkisi</li>
+              </ul></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="mod-8-btn" aria-expanded="false" aria-controls="mod-8"><span class="acc__num">08</span><span class="acc__title">Teslim ve loudness</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="mod-8" role="region" aria-labelledby="mod-8-btn"><div class="acc__inner"><ul class="acc__list">
+                <li class="is-lufs"><span class="tag">LUFS</span>Integrated ölçüm ve hedefler: −14, −16, kulüp için yaklaşık −9</li>
+                <li>Platforma göre dosya formatı ve teslim</li>
+                <li class="is-lufs"><span class="tag">LUFS</span>Son kontrol: referans parçayla aynı seviyeye eşitleyip kıyaslamak</li>
+              </ul></div></div>
+            </div>
+
           </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-2-btn" aria-expanded="false" aria-controls="sss-2"><span class="acc__title">Kursa başlamak için önceden müzik prodüksiyon bilgisi gerekli mi?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="sss-2" role="region" aria-labelledby="sss-2-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="egitmenler" aria-labelledby="egitmenler-baslik">
+      <div class="container sec__grid">
+        <div class="sec__num" aria-hidden="true">03</div>
+        <div class="sec__body">
+          <h2 id="egitmenler-baslik">Eğitmenler</h2>
+          <div class="person">
+            <div class="person__photo" data-reveal>
+              <div class="person__ph" aria-hidden="true"><b>Fotoğraf yeri</b><span>4 : 5</span></div>
+              <img src="assets/egitmen.jpg" alt="Betül Abla portresi" width="640" height="800" loading="lazy" onerror="this.remove()">
+            </div>
+            <div data-reveal style="--i:1">
+              <p class="label">Mastering eğitmeni</p>
+              <h3 class="person__name">Betül Abla</h3>
+              <p class="lead">Mastering derslerini Betül Abla anlatıyor.</p>
+              <dl class="spec">
+                <div class="spec__row"><dt>Ad</dt><dd>Betül Abla</dd></div>
+                <div class="spec__row"><dt>Alan</dt><dd>Mastering</dd></div>
+                <div class="spec__row"><dt>Biyografi</dt><dd><span class="ph">Yakında eklenecek</span></dd></div>
+              </dl>
+            </div>
           </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-3-btn" aria-expanded="false" aria-controls="sss-3"><span class="acc__title">Hangi program (DAW) üzerinden anlatılıyor?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="sss-3" role="region" aria-labelledby="sss-3-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--ink" id="kayit" aria-labelledby="kayit-baslik">
+      <div class="container sec__grid">
+        <div class="sec__num" aria-hidden="true">04</div>
+        <div class="sec__body">
+          <h2 id="kayit-baslik">Kayıt</h2>
+          <p class="lead">Tek fiyat, sekiz modül. Gerisi kulağa kalmış.</p>
+          <div class="deal">
+            <p class="deal__price" data-reveal>150 TL<small>Kurs ücreti</small></p>
+            <div data-reveal style="--i:1">
+              <dl class="spec">
+                <div class="spec__row"><dt>İçerik</dt><dd>Mixing, mastering, LUFS ölçümü</dd></div>
+                <div class="spec__row"><dt>Modül</dt><dd>8</dd></div>
+                <div class="spec__row"><dt>Ücret</dt><dd>150 TL</dd></div>
+              </dl>
+              <a class="btn btn--primary btn--lg btn--block" href="#">Kayıt ol</a>
+            </div>
           </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-4-btn" aria-expanded="false" aria-controls="sss-4"><span class="acc__title">Dersler nasıl işleniyor, ne kadar süre erişebilirim?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="sss-4" role="region" aria-labelledby="sss-4-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
-          </div>
-          <div class="acc__item">
-            <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-5-btn" aria-expanded="false" aria-controls="sss-5"><span class="acc__title">Ücretsiz ders var mı, nasıl ulaşabilirim?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
-            <div class="acc__panel" id="sss-5" role="region" aria-labelledby="sss-5-btn"><div class="acc__inner"><p><span class="ph">[Cevap eklenecek]</span></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="sss" aria-labelledby="sss-baslik">
+      <div class="container sec__grid">
+        <div class="sec__num" aria-hidden="true">05</div>
+        <div class="sec__body">
+          <h2 id="sss-baslik">Sık sorulanlar</h2>
+          <div class="acc acc--q" data-acc data-reveal>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-1-btn" aria-expanded="false" aria-controls="sss-1"><span class="acc__title">LUFS ile dB aynı şey mi?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-1" role="region" aria-labelledby="sss-1-btn"><div class="acc__inner"><p>Değil. dBFS dijital sinyalin seviyesini ya da tepesini ölçer. LUFS ise kulağın duyduğu yüksekliği, frekansa göre ağırlıklandırarak ve zamana yayarak ölçer. Yani iki parçanın tepesi aynı olabilir, biri yine de çok daha yüksek gelir.</p></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-2-btn" aria-expanded="false" aria-controls="sss-2"><span class="acc__title">Neden −14 LUFS?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-2" role="region" aria-labelledby="sss-2-btn"><div class="acc__inner"><p>Birçok streaming platformu yüklenen parçaları yaklaşık bu seviyeye normalize eder. Daha yüksek yüklersen sesi kısarlar; yani fazladan sıkıştırdığın dinamikler boşa gider. Değerler platforma göre değişir ve zamanla güncellenir.</p></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-3-btn" aria-expanded="false" aria-controls="sss-3"><span class="acc__title">Kulüp için −9 gibi yüksek bir hedef mantıklı mı?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-3" role="region" aria-labelledby="sss-3-btn"><div class="acc__inner"><p>Kulüp ve DJ setinde yüksek seviye işe yarar. Streaming'de ise aynı dosya kısılır. İkisi için ayrı teslim hazırlamak çoğu zaman en temiz çözümdür.</p></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-4-btn" aria-expanded="false" aria-controls="sss-4"><span class="acc__title">True peak nedir, neden −1 dBTP?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-4" role="region" aria-labelledby="sss-4-btn"><div class="acc__inner"><p>Dijital örnekler arasında kalan, ama dönüştürmede (MP3, AAC gibi) tepe yapabilen seviyeleri de ölçer. Encoder'a girerken taşma olmasın diye tavan genelde −1 dBTP civarında bırakılır.</p></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-5-btn" aria-expanded="false" aria-controls="sss-5"><span class="acc__title">LUFS ölçmek için ne lazım?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-5" role="region" aria-labelledby="sss-5-btn"><div class="acc__inner"><p>Bir LUFS metre. Çoğu DAW'ın kendi ölçeri ya da ücretsiz eklentiler var. Derste ölçümü nasıl okuyacağını da gösteriyoruz.</p></div></div>
+            </div>
+
+            <div class="acc__item">
+              <h3 class="acc__head"><button class="acc__trigger" type="button" id="sss-6-btn" aria-expanded="false" aria-controls="sss-6"><span class="acc__title">Kurs kaç TL?</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+              <div class="acc__panel" id="sss-6" role="region" aria-labelledby="sss-6-btn"><div class="acc__inner"><p>150 TL.</p></div></div>
+            </div>
+
           </div>
         </div>
       </div>
@@ -257,16 +313,21 @@
     <div class="container footer__grid">
       <div>
         <a class="brand" href="#top" aria-label="Başa dön"><span class="brand__mark" aria-hidden="true"></span><span data-brand></span></a>
-        <p class="footer__about">Mixing ve mastering eğitimi.</p>
+        <p class="footer__about">Mixing ve mastering kursu. Sesin kısılmadan duyulsun diye.</p>
       </div>
       <!-- YER TUTUCU: gerçek sosyal medya bağlantılarını ekle -->
       <nav aria-label="Sosyal medya">
+        <p class="label footer__h">Sosyal</p>
         <ul class="social">
           <li><a href="#">Instagram</a></li>
           <li><a href="#">YouTube</a></li>
           <li><a href="#">TikTok</a></li>
         </ul>
       </nav>
+      <div>
+        <p class="label footer__h">Ölçüm</p>
+        <p class="footer__lufs">Bugünkü LUFS: −14,0<small>Hedefte. Dokunmayın.</small></p>
+      </div>
     </div>
     <div class="container footer__bottom">
       <p>© <span data-year></span> <span data-brand></span>. Tüm hakları saklıdır.</p>
